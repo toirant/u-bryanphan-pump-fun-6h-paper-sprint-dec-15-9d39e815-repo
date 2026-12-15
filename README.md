@@ -42,3 +42,5 @@ Graded locally with the kit's `grade-local --driver process` on the dev
 window: net PnL **-0.058 SOL** over 81 round-trip coins (162 fills, win
 rate 19.8%, max drawdown 0.75%), guardrails met. That is a dev-window
 number, not a forecast; the final runs on a fresh 6-hour window.
+
+[Bounty page](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
